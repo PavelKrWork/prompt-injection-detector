@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+.idea/
+.vscode/
+*.safetensors
+*.bin
+*.pt
+*.pth
+.cache/
